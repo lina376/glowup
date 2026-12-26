@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | GlowUp</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        Free shipping on orders over 100 DT
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">GlowUp.</a>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="skincare.html">Skincare</a>
+                <a href="makeup.html">Makeup</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="cart.html">
+                    Cart <span class="cart-count">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+
+        <div class="cart-heading">
+            <h1>Shopping Cart</h1>
+            <p>Review your beauty essentials before checkout.</p>
+        </div>
+
+        <div class="cart-container">
+
+            <!-- Cart Products -->
+            <div class="cart-products" id="cart-items">
+
+                <!-- Products will be displayed here using JavaScript -->
+
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">0 DT</span>
+                </div>
+
+                <div class="summary-line">
+                    <span>Shipping</span>
+                    <span id="cart-shipping">0 DT</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cart-total">0 DT</span>
+                </div>
+
+                <button class="checkout-btn" id="checkout-btn">
+                    Proceed to Checkout
+                </button>
+
+                <a href="shop.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 GlowUp. All rights reserved.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+
+</body>
+</html>
